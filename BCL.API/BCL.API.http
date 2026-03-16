@@ -1,0 +1,6 @@
+@BCL.API_HostAddress = http://localhost:5207
+
+GET {{BCL.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="BCL.API/BCL.API.csproj" />
+  <Project Path="BCL.DESKTOP/BCL.DESKTOP.csproj" />
+  <Project Path="BCL.Shared/BCL.Shared.csproj" />
+  <Project Path="BelleCroissantLyonnais.Tests/BelleCroissantLyonnais.Tests.csproj" />
+</Solution>

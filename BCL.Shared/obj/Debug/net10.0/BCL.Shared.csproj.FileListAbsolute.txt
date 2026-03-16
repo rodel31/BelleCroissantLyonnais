@@ -1,0 +1,11 @@
+C:\Users\TCLASS_Rod\Desktop\WSCTestProjects\Session2_Project\BelleCroissantLyonnais\BCL.Shared\bin\Debug\net10.0\BCL.Shared.deps.json
+C:\Users\TCLASS_Rod\Desktop\WSCTestProjects\Session2_Project\BelleCroissantLyonnais\BCL.Shared\bin\Debug\net10.0\BCL.Shared.dll
+C:\Users\TCLASS_Rod\Desktop\WSCTestProjects\Session2_Project\BelleCroissantLyonnais\BCL.Shared\bin\Debug\net10.0\BCL.Shared.pdb
+C:\Users\TCLASS_Rod\Desktop\WSCTestProjects\Session2_Project\BelleCroissantLyonnais\BCL.Shared\obj\Debug\net10.0\BCL.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\TCLASS_Rod\Desktop\WSCTestProjects\Session2_Project\BelleCroissantLyonnais\BCL.Shared\obj\Debug\net10.0\BCL.Shared.AssemblyInfoInputs.cache
+C:\Users\TCLASS_Rod\Desktop\WSCTestProjects\Session2_Project\BelleCroissantLyonnais\BCL.Shared\obj\Debug\net10.0\BCL.Shared.AssemblyInfo.cs
+C:\Users\TCLASS_Rod\Desktop\WSCTestProjects\Session2_Project\BelleCroissantLyonnais\BCL.Shared\obj\Debug\net10.0\BCL.Shared.csproj.CoreCompileInputs.cache
+C:\Users\TCLASS_Rod\Desktop\WSCTestProjects\Session2_Project\BelleCroissantLyonnais\BCL.Shared\obj\Debug\net10.0\BCL.Shared.dll
+C:\Users\TCLASS_Rod\Desktop\WSCTestProjects\Session2_Project\BelleCroissantLyonnais\BCL.Shared\obj\Debug\net10.0\refint\BCL.Shared.dll
+C:\Users\TCLASS_Rod\Desktop\WSCTestProjects\Session2_Project\BelleCroissantLyonnais\BCL.Shared\obj\Debug\net10.0\BCL.Shared.pdb
+C:\Users\TCLASS_Rod\Desktop\WSCTestProjects\Session2_Project\BelleCroissantLyonnais\BCL.Shared\obj\Debug\net10.0\ref\BCL.Shared.dll
